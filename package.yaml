@@ -1,5 +1,6 @@
 ---
 name: github-ls
+synopsis: CLI tool to list your GitHub repositories
 version: 1.0.1
 
 license: MIT
